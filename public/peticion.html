@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de Petición</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Formulario de Petición</h1>
+
+    <p class="aviso">
+      Este formulario es de práctica. No use datos reales.
+    </p>
+
+    <form id="formPeticion">
+      <label for="nombre">Nombre completo</label>
+      <input id="nombre" name="nombre" type="text" required />
+
+      <label for="tipoDocumento">Tipo de documento</label>
+      <select id="tipoDocumento" name="tipoDocumento" required>
+        <option value="CC">Cédula de Ciudadanía</option>
+        <option value="CE">Cédula de Extranjería</option>
+        <option value="PRACTICA">Práctica</option>
+      </select>
+
+      <label for="documento">Número de documento</label>
+      <input id="documento" name="documento" type="text" required />
+
+      <label for="correo">Correo electrónico</label>
+      <input id="correo" name="correo" type="email" required />
+
+      <label for="entidad">Entidad destinataria</label>
+      <input id="entidad" name="entidad" type="text" required />
+
+      <label for="asunto">Asunto</label>
+      <input id="asunto" name="asunto" type="text" required />
+
+      <label for="tipoPeticion">Tipo de solicitud o ruta</label>
+      <select id="tipoPeticion" name="tipoPeticion" required>
+        <option value="">Seleccione</option>
+        <option value="derecho_peticion">Derecho de petición general</option>
+        <option value="informacion_publica">Solicitud de información pública</option>
+        <option value="copias">Solicitud de copias</option>
+        <option value="estado_tramite">Solicitud de estado de trámite</option>
+        <option value="orientacion_ruta">Orientación sobre ruta institucional</option>
+        <option value="querella_policiva">Orientación para posible querella policiva</option>
+      </select>
+
+      <div id="ayudaTipoPeticion" class="aviso">
+        Seleccione un tipo de solicitud para ver una orientación inicial.
+      </div>
+
+      <section class="aviso">
+        <h3>Recomendación</h3>
+        <p>
+          Escriba los hechos de forma clara, respetuosa y verificable.
+          No incluya acusaciones sin soporte ni datos sensibles innecesarios.
+        </p>
+      </section>
+
+      <label for="hechos">Hechos o contexto</label>
+      <textarea id="hechos" name="hechos" rows="5" required></textarea>
+
+      <label for="solicitud">Solicitud</label>
+      <textarea id="solicitud" name="solicitud" rows="5" required></textarea>
+
+      <label for="anexos">Anexos</label>
+      <textarea id="anexos" name="anexos" rows="3"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <section>
+      <h2>Vista previa del borrador</h2>
+      <div id="vistaPrevia"><p>Complete el formulario y haga clic en "Vista previa" para ver el borrador.</p></div>
+      <button type="button" id="btnVistaPrevia">Vista previa</button>
+    </section>
+
+    <p>
+      <a href="/login.html">Ir al login</a>
+    </p>
+  </main>
+
+  <script src="/js/peticion.js"></script>
+</body>
+</html>

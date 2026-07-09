@@ -1,0 +1,14 @@
+{
+  "name": "modulo5-clase55",
+  "version": "1.0.0",
+  "description": "Plataforma de Orientación y Peticiones Ciudadanas - Clase 55",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "docx": "^8.5.0"
+  }
+}
